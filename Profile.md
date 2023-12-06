@@ -62,7 +62,7 @@
 
 <h2 align="center">  📊 GitHub Stats </h2>
 
-<div align=center>
+<div align="center">
 
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Pedroc96&theme=nord&hide_border=false)
 <br/>
