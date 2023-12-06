@@ -34,7 +34,7 @@
     <img src="https://skillicons.dev/icons?i=react,bootstrap,laravel,nodejs,express" />
 </div>
 
-<h2 align="center"> 🛠️ Tools 🛠️: </h2>
+<h2 align="center"> 🛠️ Tools 🛠️ </h2>
 <div align="center">
     <img src="https://skillicons.dev/icons?i=vscode,github,figma,tailwind,git,mysql" />
 </div>
