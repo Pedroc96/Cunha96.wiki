@@ -48,18 +48,6 @@
 
 <br/>
 
-<h2 align="center">✍️ Random Dev Quote</h2>
-
-
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=vertical&border=true&theme=nord)](https://github.com/piyushsuthar/github-readme-quotes)
-
-
-<br/>
-
-<hr/>
-
-<br/>
-
 <h2 align="center">  📊 GitHub Stats </h2>
 
 <div align="center">
