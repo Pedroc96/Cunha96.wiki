@@ -29,10 +29,14 @@
     <img src="https://skillicons.dev/icons?i=html,css,js,php" />
 </div>
 
+<br/>
+
 <h2 align="center"> 🧰  Frameworks 🧰  </h2>
 <div align="center">
     <img src="https://skillicons.dev/icons?i=react,bootstrap,laravel,nodejs,express" />
 </div>
+
+<br/>
 
 <h2 align="center"> 🛠️ Tools 🛠️ </h2>
 <div align="center">
