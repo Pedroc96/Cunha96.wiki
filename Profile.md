@@ -46,7 +46,7 @@
 <br/>
 
 <h2 align="center">⚡ Stats ⚡</h2>
-<br>
+
 <div align=center>
 
   ![Pedroc96's Stats](https://github-readme-stats.vercel.app/api?username=Pedroc96&theme=nord&show_icons=true&hide_border=false&count_private=true)
