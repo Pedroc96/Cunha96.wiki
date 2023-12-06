@@ -48,9 +48,10 @@
 
 <br/>
 
-<h2 align="center">  ✍️ Random Dev Quote </h2>
-![random](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
+<h2 align="center"> ✍️ Random Dev Quote </h2>
+<div align="center">
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+</div>
 <br/>
 
 <hr/>
