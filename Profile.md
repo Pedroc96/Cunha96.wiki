@@ -1,7 +1,7 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=pedroc96.pedroc96" />
 
 <h3 align="center">
-   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&pause=1000&color=135AF7&center=true&vCenter=true&random=false&width=435&lines=Hello+World!;I'M+Pedro++Cunha" alt="Typing SVG" /></a>
+   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&pause=1000&size=40&color=135AF7&center=true&vCenter=true&random=false&width=545&lines=Hello+World!;I'M+Pedro++Cunha" alt="Typing SVG" /></a>
 </h3>
 
 <h3 align="center">A passionate software developer from Portugal :portugal: </h3>
@@ -48,9 +48,11 @@
 
 <br/>
 
-<h2 align="center">   ✍️ Random Dev Quote  </h2>
+<h2 align="center">✍️ Random Dev Quote</h2>
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+
+[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=vertical&border=true&theme=nord)](https://github.com/piyushsuthar/github-readme-quotes)
+
 
 <br/>
 
@@ -62,9 +64,9 @@
 
 <div align=center>
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=Pedroc96&theme=dark&hide_border=false)
+![](https://github-readme-streak-stats.herokuapp.com/?user=Pedroc96&theme=nord&hide_border=false)
 <br/>
-![](https://github-readme-stats.vercel.app/api?username=Pedroc96&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![](https://github-readme-stats.vercel.app/api?username=Pedroc96&theme=nord&hide_border=false&include_all_commits=true&count_private=true)
 <br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pedroc96&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pedroc96&theme=node&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 </div>
