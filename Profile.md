@@ -45,7 +45,16 @@
 
 <br/>
 
-<h2 align="center">⚡ Stats ⚡</h2>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+
+<br/>
+
+<hr/>
+
+<br/>
+
+<h2 align="center">📊 GitHub Stats</h2>
 
 <div align=center>
 
