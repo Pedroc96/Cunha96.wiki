@@ -53,6 +53,6 @@
   
  ![Pedroc96's Streak](https://github-readme-streak-stats.herokuapp.com/?user=Pedroc96&theme=nord&hide_border=false)
 
-![Pedroc96's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/username=Pedroc96&theme=nord&show_icons=true&hide_border=false&layout=compact)
+![Pedroc96's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pedroc96&theme=nord&show_icons=true&hide_border=false&layout=compact)
 
 </div>
