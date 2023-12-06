@@ -68,5 +68,5 @@
 <br/>
 ![](https://github-readme-stats.vercel.app/api?username=Pedroc96&theme=nord&hide_border=false&include_all_commits=true&count_private=true)
 <br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pedroc96&theme=node&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pedroc96&theme=nord&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 </div>
