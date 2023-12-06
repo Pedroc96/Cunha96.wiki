@@ -1,8 +1,8 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=pedroc96.pedroc96" />
 
-<h1 align="center">
+<h3 align="center">
    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&pause=1000&color=135AF7&center=true&vCenter=true&random=false&width=435&lines=Hello+World!;I'M+Pedro++Cunha" alt="Typing SVG" /></a>
-</h1>
+</h3>
 
 <h3 align="center">A passionate software developer from Portugal :portugal: </h3>
 
@@ -45,7 +45,7 @@
 
 <br/>
 
-### ✍️ Random Dev Quote
+## ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 <br/>
@@ -54,7 +54,7 @@
 
 <br/>
 
-<h2 align="center">📊 GitHub Stats</h2>
+## 📊 GitHub Stats
 
 <div align=center>
 
