@@ -48,10 +48,10 @@
 
 <br/>
 
-<h2 align="center"> ✍️ Random Dev Quote </h2>
-<div align="center">
+<h2 align="center">   ✍️ Random Dev Quote  </h2>
+
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-</div>
+
 <br/>
 
 <hr/>
@@ -62,7 +62,9 @@
 
 <div align=center>
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=Pedroc96&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api?username=Pedroc96&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=Pedroc96&theme=dark&hide_border=false)
+<br/>
+![](https://github-readme-stats.vercel.app/api?username=Pedroc96&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pedroc96&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 </div>
