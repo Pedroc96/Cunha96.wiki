@@ -58,10 +58,8 @@
 
 <div align=center>
 
-  ![Pedroc96's Stats](https://github-readme-stats.vercel.app/api?username=Pedroc96&theme=nord&show_icons=true&hide_border=false&count_private=true)
-  
- ![Pedroc96's Streak](https://github-readme-streak-stats.herokuapp.com/?user=Pedroc96&theme=nord&hide_border=false)
-
-![Pedroc96's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pedroc96&theme=nord&show_icons=true&hide_border=false&layout=compact)
+![](https://github-readme-stats.vercel.app/api?username=Pedroc96&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=Pedroc96&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pedroc96&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 </div>
